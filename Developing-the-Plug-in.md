@@ -5,6 +5,7 @@ waffle.io is used as backlog manager for all the issues in this project. Click t
 
 #### Helping With this Plug-in
 Coding and graphics contributions are most welcome! If you want to help you can follow these steps:
+
 1. Download Strange Eons 3 (SE3) from [here](http://cgjennings.ca/eons/download/update.html)
 2. Fork this repository
 3. Open SE3 and choose File/Open Project... and choose the folder of your local repository
