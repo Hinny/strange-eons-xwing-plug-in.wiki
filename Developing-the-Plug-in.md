@@ -3,7 +3,7 @@ waffle.io is used as backlog manager for all the issues in this project. Click t
 
 [![Stories in Ready](https://badge.waffle.io/Hinny/strange-eons-xwing-plug-in.svg?label=ready&title=Ready)](http://waffle.io/Hinny/strange-eons-xwing-plug-in)
 
-#### Helping With this Plug-in
+#### Contributing to the Plug-in
 Coding and graphics contributions are most welcome! If you want to help you can follow these steps:
 
 1. Download Strange Eons 3 (SE3) from [here](http://cgjennings.ca/eons/download/update.html)
