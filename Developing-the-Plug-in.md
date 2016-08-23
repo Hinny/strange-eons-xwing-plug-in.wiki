@@ -1,12 +1,13 @@
 #### Contributing to the Plug-in
-Coding and graphics contributions are most welcome! If you want to help you can follow these steps:
+Coding, graphics and translation contributions are most welcome! If you want to help you can follow these steps:
 
 1. Download Strange Eons 3 (SE3) from [here](http://cgjennings.ca/eons/download/update.html)
-2. Fork this repository
+2. Clone this repository (big green button labeled "Clone or download")
 3. Open SE3 and choose File/Open Project... and choose the folder of your local repository
 4. Make changes (it is recommended that you use Strange Eons' editors for this, so you easily can test your changes)
 5. Test the changes using Strange Eons (you may use the User Story Definition of Done as a guideline)
-6. Make a pull request
+6. Commit relevant changes and push to a branch (other than "master")
+7. Make a pull request (go to "branches" in github and hit "New pull request")
 
 #### strange-eons-xwing-plug-in Backlog
 waffle.io is used as backlog manager for all the issues in this project. Click the banner below to go to the story board:
