@@ -10,9 +10,7 @@ Coding, graphics and translation contributions are most welcome! If you want to 
 7. Make a pull request (go to "branches" in github and hit "New pull request")
 
 #### strange-eons-xwing-plug-in Backlog
-waffle.io is used as backlog manager for all the issues in this project. Click the banner below to go to the story board:
-
-[![Stories in Ready](https://badge.waffle.io/Hinny/strange-eons-xwing-plug-in.svg?label=ready&title=Ready)](http://waffle.io/Hinny/strange-eons-xwing-plug-in)
+Github projects backlog manager for all the issues in this project. The issue labels that are just numbers is size estimations.
 
 #### Developer Manual for Strange Eons
 Here you will find much info for developing the plug-in:
