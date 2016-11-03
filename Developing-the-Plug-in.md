@@ -1,7 +1,7 @@
 #### Contributing to the Plug-in
 Coding, graphics and translation contributions are most welcome! If you want to help you can follow these steps:
 
-1. Download Strange Eons 3 (SE3) from [here](http://cgjennings.ca/eons/download/update.html)
+0. Download Strange Eons 3 (SE3) from [here](http://cgjennings.ca/eons/download/update.html)
 1. Clone this repository (big green button labeled "Clone or download")
 1. Create a development branch (git checkout -b your_branch_name)
 1. Open SE3 and choose File/Open Project... and choose the folder of your local repository
