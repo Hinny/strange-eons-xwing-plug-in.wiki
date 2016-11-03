@@ -1,14 +1,14 @@
 #### Contributing to the Plug-in
 Coding, graphics and translation contributions are most welcome! If you want to help you can follow these steps:
 
-#. Download Strange Eons 3 (SE3) from [here](http://cgjennings.ca/eons/download/update.html)
-#. Clone this repository (big green button labeled "Clone or download")
-#. 
-#. Open SE3 and choose File/Open Project... and choose the folder of your local repository
-#. Make changes (it is recommended that you use Strange Eons' editors for this, so you easily can test your changes)
-#. Test the changes using Strange Eons (you may use the User Story Definition of Done as a guideline)
-#. Commit relevant changes and push to a branch (other than "master")
-#. Make a pull request (go to "branches" in github and hit "New pull request")
+1. Download Strange Eons 3 (SE3) from [here](http://cgjennings.ca/eons/download/update.html)
+1. Clone this repository (big green button labeled "Clone or download")
+3. 
+4. Open SE3 and choose File/Open Project... and choose the folder of your local repository
+5. Make changes (it is recommended that you use Strange Eons' editors for this, so you easily can test your changes)
+6. Test the changes using Strange Eons (you may use the User Story Definition of Done as a guideline)
+7. Commit relevant changes and push to a branch (other than "master")
+8. Make a pull request (go to "branches" in github and hit "New pull request")
 
 #### strange-eons-xwing-plug-in Backlog
 Github projects backlog manager for all the issues in this project. The issue labels that are just numbers is size estimations.
