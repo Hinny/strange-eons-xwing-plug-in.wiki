@@ -2,6 +2,9 @@ Welcome to the strange-eons-xwing-plug-in wiki!
 
 Create custom content for Star Wars X-wing miniature game by FFG.
 
+Update from the creator of this plug-in:
+I don't have the time I need to devote to this project at the moment, but pleas feel free to contribute without me.
+
 #### What is Strange Eons?
 http://cgjennings.ca/eons/
 
