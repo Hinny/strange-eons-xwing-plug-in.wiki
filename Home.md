@@ -12,7 +12,7 @@ If you only want to get started creating new X-wing cards, just follow these ste
 3. Open X-wing.seext with Strange Eons 3 and follow the instructions.
 
 ### Developer Setup
-Go to [Developer Setup](https://github.com/Hinny/strange-eons-xwing-plug-in/wiki/Setup)
+Go to [Developer Setup](https://github.com/Hinny/strange-eons-xwing-plug-in/wiki/Developer-Setup)
 
 ### Want to Help Out?
 Go to [Developing the Plug in](https://github.com/Hinny/strange-eons-xwing-plug-in/wiki/Developing-the-Plug-in)
