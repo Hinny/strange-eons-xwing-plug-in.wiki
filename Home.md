@@ -2,11 +2,11 @@ Welcome to the strange-eons-xwing-plug-in wiki!
 
 Create custom content for Star Wars X-wing miniature game by FFG.
 
-#### What is Strange Eons?
+### What is Strange Eons?
 http://cgjennings.ca/eons/
 
-#### Download the latest X-wing plug-in version
+### Download the latest X-wing plug-in version
 If you want to download the latest version available just goto https://github.com/Hinny/strange-eons-xwing-plug-in/blob/master/X-wing.seext and press "View Raw" to start the download. Then open the downloaded file with Strange Eons application and follow the instructions there.
 
-#### Want to Help Out?
+### Want to Help Out?
 Go to [Developing the Plug in](https://github.com/Hinny/strange-eons-xwing-plug-in/wiki/Developing-the-Plug-in)
