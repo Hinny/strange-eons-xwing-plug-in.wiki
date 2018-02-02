@@ -8,11 +8,11 @@ http://cgjennings.ca/eons/
 ### Only want to use the plug-in?
 If you only want to get started creating new X-wing cards, just follow these steps:
 1. Download and install [Strange Eons 3](http://cgjennings.ca/eons/download/update.html)
-2. Download the latest [X-wing plug-in version](https://github.com/Hinny/strange-eons-xwing-plug-in/blob/master/X-wing.seext?raw=true).
-3. Open X-wing.seext with Strange Eons 3 and follow the instructions.
+2. Download the latest [X-wing plug-in version](https://github.com/Hinny/strange-eons-xwing-plug-in/blob/master/X-wing.seext?raw=true)
+3. Open X-wing.seext with Strange Eons 3 and follow the instructions
 
 ### Developer Setup
-Go to [Developer Setup](https://github.com/Hinny/strange-eons-xwing-plug-in/wiki/Developer-Setup)
+Go to [Developer Setup](https://github.com/Hinny/strange-eons-xwing-plug-in/wiki/Developer-Setup).
 
 ### Want to Help Out?
-Go to [Developing the Plug in](https://github.com/Hinny/strange-eons-xwing-plug-in/wiki/Developing-the-Plug-in)
+Go to [Developing the Plug in](https://github.com/Hinny/strange-eons-xwing-plug-in/wiki/Developing-the-Plug-in).
