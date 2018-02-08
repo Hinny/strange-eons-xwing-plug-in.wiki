@@ -14,12 +14,6 @@ Github projects backlog manager for all the issues in this project and is found 
 
 (The issue labels that are just numbers are size estimations.)
 
-### Developer Manual for Strange Eons
-Here you will find much info for developing the plug-in:
-http://basement.cgjennings.ca/Developer+Manual
-
-Also you can send a question to my e-mail (or other means) or ask questions on the Strange Eons forums (found [here](http://basement.cgjennings.ca/forums))
-
 ### User Story Definition of Done
 Use your own judgement on this and copy relevant parts and paste into user stories to make a helpful checklist
 - [ ] Do user story functionality
