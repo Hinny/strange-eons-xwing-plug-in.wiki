@@ -5,7 +5,7 @@ Create custom content for Star Wars X-wing miniature game by FFG.
 ### What is Strange Eons?
 http://cgjennings.ca/eons/
 
-### Only want to use the plug-in?
+### Only Want to Use the Plug-in?
 If you only want to get started creating new X-wing cards, just follow these steps:
 1. Download and install [Strange Eons 3](http://cgjennings.ca/eons/download/update.html)
 1. Download the latest [X-wing plug-in version](https://github.com/Hinny/strange-eons-xwing-plug-in/blob/master/X-wing.seext?raw=true)
