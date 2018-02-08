@@ -10,7 +10,8 @@ Coding, graphics and translation contributions are most welcome! If you want to 
 1. Make a pull request (go to "branches" in github and hit "New pull request")
 
 ### strange-eons-xwing-plug-in Backlog
-Github projects backlog manager for all the issues in this project and is found [here](https://github.com/Hinny/strange-eons-xwing-plug-in/projects/1)
+Github projects is used as a backlog manager for all the issues in this project and it is found here:
+[Backlog](https://github.com/Hinny/strange-eons-xwing-plug-in/projects/1)
 
 (The issue labels that are just numbers are size estimations.)
 
