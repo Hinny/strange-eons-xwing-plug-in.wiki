@@ -6,7 +6,7 @@
    * X-wing/seproject.template
    * test/seproject.template
 
-Then rename the copies to "seproject" (without ".template") to enable opening the project in SE3 editor.
+   Then rename the copies to "seproject" (without ".template") to enable opening the project in SE3 editor.
 1. Open SE3 and choose File/Open Project... and choose the root folder of your local repository
 
 ### Developer Manual for Strange Eons
