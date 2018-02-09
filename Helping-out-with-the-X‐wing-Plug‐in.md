@@ -1,7 +1,7 @@
 ### Contributing to the Plug-in
 Coding, graphics and translation contributions are most welcome! If you want to help you can follow these steps:
 
-1. Follow the [Developer Setup](https://github.com/Hinny/strange-eons-xwing-plug-in/wiki/Developing-the-X-wing-Plug-in#developer-setup)
+1. Follow the [Developer Setup](https://github.com/Hinny/strange-eons-xwing-plug-in/wiki/Developing-the-X‐wing-Plug‐in#developer-setup)
 1. Create a development branch (git checkout -b your_branch_name)
 1. Make changes (it is recommended that you use Strange Eons' editors for this, so you easily can test your changes)
 1. Test the changes using Strange Eons (you may use the User Story Definition of Done as a guideline)
