@@ -9,6 +9,9 @@ For more information about SE3, visit http://cgjennings.ca/eons/.
 
 For more information about X-wing, visit https://www.fantasyflightgames.com/en/products/x-wing/.
 
+### X-wing Second Edition
+If you want to create custom content for Star Wars: X-wing Second Edition, visit the following page: https://github.com/Hinny/strange-eons-xwing2 (warning: work in progress).
+
 ### Only Want to Use the Plug-in?
 If you only want to get started creating new X-wing cards, just follow these steps:
 1. Download and install [Strange Eons 3](http://cgjennings.ca/eons/download/update.html)
